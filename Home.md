@@ -16,4 +16,11 @@ The core module is the central app that ties all other modules together. It mana
 ## Vosk STT Module
 This is an offline speech to text module that exposes its services to apps that may need it.
 
+## Parser Module
+This module receives text input, and breaks it down to determine what skill or module the text relates to, and it extracts entities that are important for operating that skill or module
+
+## Calendar Skill Module
+The Calendar Skill Module illustrates how a skill can interact with the framework, and be used to perform useful actions for the user. 
+
 ## How the Assistant Framework works
+To be continued....
