@@ -22,6 +22,15 @@ This module receives text input, and breaks it down to determine what skill or m
 ### Calendar Skill Module
 The Calendar Skill Module illustrates how a skill can interact with the framework, and be used to perform useful actions for the user. 
 
-## How the Assistant Framework works
-### Core Module
-Upon startup core module queries the package manager for all packages that implement <meta-data> in their manifest, under the <application> tag (not as part of a component). The Core module then logs the package name, and sends it an intent to pass along relevant information to itself or other modules in the system (such as the parser module).
+## Sapphire Assistant Framework Module Roles
+### Core Modules
+
+### Processor Modules
+
+
+### Input Modules
+
+
+### Output Modules
+
+### Generic Modules
