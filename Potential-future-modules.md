@@ -10,5 +10,10 @@ This would be a simple module ment to take an intent and convert it to a format 
 This may be the same as the Command Line module, but it's specifically geared towards interfacing with Termux on Android
 
 * Condition Module:
+This module will offer a way of triggering intents based on a multi-condition situation. For example, a user may want to trigger an intent only if the phone is charging or the sun is up. This can check that all conditions are met before proceeding
+
 * UserCustom Module:
+This is a module that would let a user create arbitrary intent sentences and attach them to arbitrary actions and routes. A user could quickly hack up a new skill on device using this module. It may have overlap with the command line module
+
 * Chatbot Module:
+This is a module to more nuanced conversation with the user, as well as speaking about contextual information related to the state, actions, decisions, and thoughts of the assistant. This is a major end goal for me
