@@ -12,8 +12,8 @@ This may be the same as the Command Line module, but it's specifically geared to
 * Condition Module:
 This module will offer a way of triggering intents based on a multi-condition situation. For example, a user may want to trigger an intent only if the phone is charging or the sun is up. This can check that all conditions are met before proceeding
 
-* UserCustom Module:
-This is a module that would let a user create arbitrary intent sentences and attach them to arbitrary actions and routes. A user could quickly hack up a new skill on device using this module. It may have overlap with the command line module
+* CustomData Module:
+This is a module that would let a user create arbitrary intent sentences and attach them to arbitrary actions and routes. Unlike CommandLine module, this one is designed to be used through voice command by a non-technical user. It's primary purpose is to create a way to track new data on the fly, in a way that is accessible or usable later. A person might no know up front what data is worth tracking or is useful to them. This module would then start tracking the input and data whenever that event occurred, and could be used to augment or transform existing skills and data
 
 * Chatbot Module:
 This is a module to more nuanced conversation with the user, as well as speaking about contextual information related to the state, actions, decisions, and thoughts of the assistant. This is a major end goal for me
