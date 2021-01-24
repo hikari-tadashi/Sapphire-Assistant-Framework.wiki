@@ -29,6 +29,6 @@ The Calendar Skill Module illustrates how a skill can interact with the framewor
 
 ### Input Modules
 
-### Output Modules
+### Terminating Modules
 
 ### Generic Modules
