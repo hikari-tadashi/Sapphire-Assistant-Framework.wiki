@@ -1,0 +1,1 @@
+I love working on projects that I can give to others, to help support the FOSS and empower users. I do this all using my own time and money. If you would like to donate, you can do so at https://paypal.me/pools/c/8vWDFtysV4
