@@ -10,8 +10,8 @@ I will be publishing it on F-Droid at a later time, but currently it is not suit
 * **Does it not work on Android 11:**  
 It should work as is on Android 11, I just don't have the resources to buy an Android 11 based phone and test it. If anything needs to be changed, it's likely the Manifest in CoreModule needs a query permission added
 
-* **Does it need Root?**  
-It does not need Root to work
+* **Does it need root?**  
+It does not need root to work
 
 * **Does it rely on Google Play services:**  
 The app does not rely on any Google Play services.
