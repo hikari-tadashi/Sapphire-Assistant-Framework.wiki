@@ -13,6 +13,4 @@ Though the Sapphire Framework contains an assistant that works out of the box (n
 * Works entirely offline/on device
 * Highly modular and extensible
 
-The best place for information on this project 
-
-To learn more about the project, please read through the rest of the wiki.
+The best place for information on this project is the GitHub wiki.
