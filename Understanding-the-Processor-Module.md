@@ -1,5 +1,12 @@
-NOTE: Stanford CoreNLP expects *TABS* not spaces. this is super important when using something like Android Studios
+## What is it?
+The Processor Module is used for natural language processing. The module takes plain text data, extracts essential information, and classifies the subject of the data. It is used to determine which route should be loaded, and what important data should be given to each module along the route.
 
+## What library/algorithm does it use?
+Stanford's CoreNLP was picked to handle the natural language processing. Being a library written entirely in Java made it easy to integrate to Android, and allows for easy configuration and training of machine learning modules 
+
+NOTE: Stanford CoreNLP expects *TABS* not spaces when reading from training files. this is super important when using an IDE like Android Studios, which does not input tabs by default
+
+## How does it work?
 When a new module is installed, or processor hasn't been configured, then the natural language processor inside the processor module needs to be trained on the intents and entities found in each skill. The goal of the SAF was to reduce developer complexity and overhead, which was a tricky task to accomplish on Android. The design relies on the Multiprocess module to do most of the heavy lifting. 
 
 When an Android intent is sent to the processor (see simple example of how SAF works) and the processor is untrained, it halts the current intent and dispatches a special intent to the Core module, placing its own package;class in ROUTE, and setting the intent action to "android.framework.module.action.REQUEST_DATA". When the intent is received by the Core module, it triggers a special routine that queries the Android package manager and retrieves all packages/classes that declare the DATA_REQUEST action in their intent filter. The Core module then places all retrieved modules in the ROUTE extra, enclosed in (parentheses). The initial ROUTE data from the processor is appended to the end. The intent then gets dispatched to the Multiprocess module.
