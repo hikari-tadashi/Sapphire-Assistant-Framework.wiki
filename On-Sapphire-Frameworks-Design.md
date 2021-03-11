@@ -1,3 +1,12 @@
+## Application Architecture
+The SF is designed to be highly modular, with no module explicitly knowing about any other module. This design allows for maximum flexibility, and reduces developer burden. The central, and only essential module is Core Module.
+
+## Role of the Core Module
+The Core Module is an application that runs the user visible foreground service (or acts as an Android assistant), starts background tasks, binds essential services, registers SF compatible modules, sends and receives data, and dispatches Android intents. Because of Androids design, there are restrictions on how applications can interact with a user and the Core Module is designed to operate within that framework. The Core Module is capable of receiving broadcasts as well, and it updates its UI via a broadcast
+
+## How data is exchanged between modules
+Android intents are the primary mechanism of data exchange between modules, though there is also a consideration to adding sockets for binary data. The Core Module dispatches an explicit intent 
+
 This information is subject to change. The project is still in Alpha, and some features have not yet been finalized
 
 This section is going to walk you through an example command from start to finish, to illustrate how the SAF works. This example makes the assumption the defaults are set, a skill is already installed and the processor is trained.
