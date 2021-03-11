@@ -1,13 +1,15 @@
 The project is broken in to several distinct modules, each of which can be developed, compiled, and installed separately. 
 
-## Essential Modules 
+# Essential Modules 
 ### Component Framework
 The Component Framework is a convenience library that defines a SAF service, and a SAF installation service. Mostly it handles sending data to the core (as a broadcast), convenience methods for manipulating SAF specific intent data, and handling module installation/registration. 
 
 ### Core Module
 This is the primary module for understanding the project and its organization. It handles the foreground service, communication between modules, SAF module registration, startup and shutdown, and the initial UI. There must be _at least_ one Core Module installed for the framework to function. 
 
-## Supporting Modules
+***
+
+# Supporting Modules
 Supporting modules are modules that are expected to be installed in some capacity, though the are not limited in scope to the features listed here. A tertiary module should be able to expect thag a supporting module *always exists*, and can be referenced as a variable rather than by an explicit module name. 
 
 ### Processor Module
@@ -21,7 +23,9 @@ This is a very unique module, which is meant to start concurrent services, and w
 ### Vosk Speech To Text Module
 This module straddles the line between a supporting module, and a tertiary module. It is not inherently needed for the operation of the framework and could be replaced by an other input module, but it is likely that a user or developer expects speech to text functionality to exist. The library used to develop this module is Vosk which is made by Carnegie Mellon University, and is the future of the Pocketsphinx project. Because it uses Vosk language models, it can support any language already supported by the Vosk project. 
 
-## Tertiary Modules 
+***
+
+# Tertiary Modules 
 Tertiary modules are modules that are not required for the operation of the Sapphire Framework, but can add functionality or features to the Framework. 
 
 ### Calendar Skill Module
