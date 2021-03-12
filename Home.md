@@ -13,4 +13,6 @@ Though the Sapphire Framework contains an assistant that works out of the box (n
 * Works entirely offline/on device
 * Highly modular and extensible
 
-The best place for information on this project is the GitHub wiki. If you want to get it touch, you can find me on [Reddit](https://www.reddit.com/r/SapphireFramework/) where I've made a subreddit to discuss the project with anyone interested 
+The best place to start on this Wiki would be the pages on [The Sapphire Frameworks Design](https://github.com/Tadashi-Hikari/Sapphire-Assistant-Framework/wiki/The-Sapphire-Framework's-Design) and [Understanding The Project Layout](https://github.com/Tadashi-Hikari/Sapphire-Assistant-Framework/wiki/Understanding-The-Project-Layout)
+
+If you want to get it touch, you can find me on [Reddit](https://www.reddit.com/r/SapphireFramework/) where I've made a subreddit to discuss the project with anyone interested 
